@@ -4,6 +4,9 @@
   <% for company in @companies %>
     <li>
       <%= company["name"] %>
+      <a  href="/companies/<%= company["id"] %>">
+        Details
+        </a>
     </li>
   <% end %>
 </ul>
